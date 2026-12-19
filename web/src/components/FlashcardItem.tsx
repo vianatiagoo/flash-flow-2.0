@@ -1,6 +1,14 @@
 import { useState } from "react";
 import type { Flashcard } from "../types/flashcard";
 
+const CATEGORY_COLORS: Record<string, { bg: string; text: string }> = {
+  JavaScript: { bg: "#fef08a", text: "#854d0e" },
+  React: { bg: "#bae6fd", text: "#075985" },
+  "Tailwind CSS": { bg: "#99f6e4", text: "#115e59" },
+  TypeScript: { bg: "#bfdbfe", text: "#1e3a8a" },
+  "Node.js": { bg: "#bbf7d0", text: "#166534" },
+};
+
 interface FlashcardItemProps {
   flashcard: Flashcard;
   onEdit: (flashcard: Flashcard) => void;
@@ -30,8 +38,8 @@ export function FlashcardItem({ flashcard, onEdit, onDelete }: FlashcardItemProp
             fontWeight: 600,
             padding: "4px 8px",
             borderRadius: "999px",
-            backgroundColor: "#e0e7ff",
-            color: "#3730a3",
+            backgroundColor: CATEGORY_COLORS[flashcard.category]?.bg ?? "#e0e7ff",
+            color: CATEGORY_COLORS[flashcard.category]?.text ?? "#3730a3",
           }}
         >
           {flashcard.category}
