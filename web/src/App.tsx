@@ -79,7 +79,7 @@ export function App() {
     >
       <header>
         <h1 style={{ margin: "0 0 4px", fontSize: "28px" }}>Flash Flow 2.0</h1>
-        <p style={{ margin: 0, color: "#6b7280" }}>
+        <p style={{ margin: 0, color: "#e0e7ff" }}>
           Crie, organize e revise seus flashcards por categoria.
         </p>
       </header>
@@ -125,7 +125,7 @@ export function App() {
         {loading ? (
           <p style={{ color: "#6b7280", margin: 0 }}>Carregando flashcards...</p>
         ) : flashcards.length === 0 ? (
-          <p style={{ color: "#6b7280", margin: 0 }}>
+          <p style={{ color: "#e0e7ff", margin: 0 }}>
             Nenhum flashcard encontrado. Crie o primeiro acima!
           </p>
         ) : (
