@@ -1,6 +1,7 @@
 # Flash Flow 2.0
 
 Aplicação full-stack para criação, organização e revisão de flashcards por categoria.
+<img width="1327" height="787" alt="Captura de Tela 2026-12-19 às 15 17 33" src="https://github.com/user-attachments/assets/056911c4-c1ac-461a-8b4a-b52958211788" />
 
 ## Funcionalidades
 
